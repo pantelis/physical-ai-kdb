@@ -1,7 +1,7 @@
 """ask "<question>": answer from your lake alone, citing evidence for every sentence.
 
 What the starter does: an agent that reads the rows of the VLA tables with three tools from
-kdb-tools (list_classes, query_objects and get_object), and an answer whose every claim names a
+evidence-grounding (list_classes, query_objects and get_object), and an answer whose every claim names a
 row and the entries of that row's evidence that support it. The validator sends back a claim
 whose row or evidence entry does not exist. The agent cannot write: it has no action tools.
 
