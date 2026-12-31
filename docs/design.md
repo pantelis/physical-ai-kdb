@@ -1,7 +1,8 @@
 # The VLA profile
 
-The checks themselves are [aegean-ai/kdb-tools](https://github.com/aegean-ai/kdb-tools). Its
-[`docs/design.md`](https://github.com/aegean-ai/kdb-tools/blob/main/docs/design.md) describes the
+The checks themselves are [evidence-grounding](https://github.com/aegean-ai/evidence-grounding) (called
+`kdb-tools` up to version 0.5.2). Its
+[`docs/design.md`](https://github.com/aegean-ai/evidence-grounding/blob/main/docs/design.md) describes the
 bundle layout, how paths and bbox coordinates are read, every rule `okf-validate`, `okf-ground`
 and `okf-diff` check for any kDB, and the ontology machinery. This repository is the profile for
 the Physical AI kDB project: the VLA classes, the rules for their rows, and the seed ontologies.
