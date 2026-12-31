@@ -64,8 +64,9 @@ prove that the sentence supports the claim it is attached to, so a TA reads a sa
 at grading time.
 
 This repository holds the tools that check your kDB. The checks come from
-[aegean-ai/kdb-tools](https://github.com/aegean-ai/kdb-tools), which other course projects that
-build a kDB share. This repository adds the rules and the seed ontology for this project.
+[evidence-grounding](https://github.com/aegean-ai/evidence-grounding), which other course projects
+that build a kDB share. Up to version 0.5.2, which includes the version this project pins, the package
+is called `kdb-tools`. This repository adds the rules and the seed ontology for this project.
 Installing it gives you both. The course runs the same tools at grading time, so a clean run
 here means the mechanical checks will pass.
 
@@ -219,7 +220,7 @@ never call a model.
 ### Pluggable rules
 
 The checks are split into a core that every kDB follows and a profile for each project. The core is
-[aegean-ai/kdb-tools](https://github.com/aegean-ai/kdb-tools). It handles OKF conformance, sources
+[evidence-grounding](https://github.com/aegean-ai/evidence-grounding). It handles OKF conformance, sources
 and citations, grounding against the PDFs, diffs, and the ontology machinery. This repository is
 the `vla` profile. It contains the rules for the page types this project needs and its seed
 ontology. The AR4 digital twin project, which builds a kDB of a robot arm's manuals and
@@ -393,7 +394,7 @@ Register the annotated copy with `RegisterMedia` once all of the paper's highlig
 
 ## The rules in detail
 
-The [kdb-tools design](https://github.com/aegean-ai/kdb-tools/blob/main/docs/design.md) lists
+The [evidence-grounding design](https://github.com/aegean-ai/evidence-grounding/blob/main/docs/design.md) lists
 the rules every kDB follows, the bundle layout, how paths and bbox coordinates are interpreted,
 and what the tools do not check. [`docs/design.md`](docs/design.md) lists the rules this
 project adds and describes its seed ontology.
