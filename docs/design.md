@@ -1,7 +1,6 @@
 # The VLA profile
 
-The checks themselves are [evidence-grounding](https://github.com/aegean-ai/evidence-grounding) (called
-`kdb-tools` up to version 0.5.2). Its
+The checks themselves are [evidence-grounding](https://github.com/aegean-ai/evidence-grounding). Its
 [`docs/design.md`](https://github.com/aegean-ai/evidence-grounding/blob/main/docs/design.md) describes the
 bundle layout, how paths and bbox coordinates are read, every rule `okf-validate`, `okf-ground`
 and `okf-diff` check for any kDB, and the ontology machinery. This repository is the profile for
@@ -22,7 +21,7 @@ highlights in the registered copy that annotates it.
 
 ## Rules
 
-`okf-validate` checks these when it has a lake, after the rules of kdb-tools. A finding's path is
+`okf-validate` checks these when it has a lake, after the rules of evidence-grounding. A finding's path is
 `<table>/<row iri>`. When a type breaks `project.iri`, the path is the type's page.
 
 | Rule | Level | Check |
