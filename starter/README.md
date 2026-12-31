@@ -77,9 +77,9 @@ longer prompt cuts it without an error, and the model then answers from what is 
 ## What the starter does
 
 `kdbagent/ingest.py` registers the PDF with `RegisterMedia`. It then reads the paper three pages
-at a time with the kdb-tools extraction agent and collects your typed facts. A `Fact` is a
+at a time with the evidence-grounding extraction agent and collects your typed facts. A `Fact` is a
 `kdb_tools.agent.Quote`, so the agent looks up every quote on the page the model named. It sends
-the ones it cannot find back to the model to fix. The agent also has the kdb-tools tools
+the ones it cannot find back to the model to fix. The agent also has the evidence-grounding tools
 `find_quote`, `find_value`, `find_cell` and `check_pages`, so the model can look a quote up before
 it answers. After `write_rows`, ingest runs `okf-validate` and `okf-ground` on the rows it wrote
 and on nothing else, so an error that an earlier ingest left does not fail this one.

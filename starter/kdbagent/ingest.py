@@ -2,7 +2,7 @@
 
 What the starter does: it registers the PDF in the lake's media table with the RegisterMedia
 action, so every row can cite it by its sha256. Then it reads the paper a few pages at a time with
-the extraction agent from kdb-tools, whose output is your typed facts. Every fact is a
+the extraction agent from evidence-grounding, whose output is your typed facts. Every fact is a
 kdb_tools.agent.Quote, so the agent sends back any quote that is not on the page it names. Last,
 it checks the rows you wrote with okf-validate and okf-ground.
 
@@ -65,7 +65,7 @@ class Ingested:
 
 def make_agent(model, root: Path | None = None, settings: dict | None = None) -> Agent[Chunk, ChunkFacts]:
     """The chunk agent. Given the kDB root, it can also call find_quote, find_value, find_cell and check_pages
-    from kdb-tools, so it can look a quote up before it answers instead of being sent back."""
+    from evidence-grounding, so it can look a quote up before it answers instead of being sent back."""
     return extraction_agent(model, ChunkFacts, INSTRUCTIONS, root=root, settings=settings)
 
 
