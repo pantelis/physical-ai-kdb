@@ -65,8 +65,8 @@ at grading time.
 
 This repository holds the tools that check your kDB. The checks come from
 [evidence-grounding](https://github.com/aegean-ai/evidence-grounding), which other course projects
-that build a kDB share. Up to version 0.5.2, which includes the version this project pins, the package
-is called `kdb-tools`. This repository adds the rules and the seed ontology for this project.
+that build a kDB share. You import it as `kdb_tools`, and up to
+version 0.5.2 it was called `kdb-tools`. This repository adds the rules and the seed ontology for this project.
 Installing it gives you both. The course runs the same tools at grading time, so a clean run
 here means the mechanical checks will pass.
 

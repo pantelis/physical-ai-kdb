@@ -1,4 +1,4 @@
-"""The Physical AI kDB profile for kdb-tools: VLA row rules, the VLA classes and the seed ontologies.
+"""The Physical AI kDB profile for evidence-grounding: VLA row rules, the VLA classes and the seed ontologies.
 
 The kDB holds types: the Term ontologies (robotics, datasets, vla-datasets) and the VLA classes of
 seeds/vla.yaml. Papers, models, datasets, results and the rest are rows of the tables those
